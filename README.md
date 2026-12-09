@@ -14,6 +14,6 @@
   </a>
 </p>
 
-- **Zephyr Technical Contributor:** Co-authored and upstreamed the device driver for the **Melexis MLX90632** infrared temperature sensor into the Zephyr RTOS kernel alongside [@aleo113](https://github.com/aleo113).
+- **Zephyr Technical Contributor:** Co-authored and upstreamed the device driver for the **Melexis MLX90632** infrared temperature sensor into the Zephyr RTOS kernel ([PR #109204](https://github.com/zephyrproject-rtos/zephyr/pull/109204))alongside [@aleo113](https://github.com/aleo113).
 - **CompTIA Security+:** Earned by passing the CompTIA SY0-701 certification exam covering network security, threat management, and cryptography.
 - **Google Cybersecurity Certificate:** Completed the hands-on specialization covering Linux, SQL, Python automation, SIEM tools, and incident response.
